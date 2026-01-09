@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bruce Ybañez | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header id="sidebar" class="eightbit">
+        <button class="toggle-sidebar" onclick="toggleSidebar()"><i class="fas fa-bars"></i></button>
+        <nav>
+            <h1 class="logo">PORTFOLIO</h1>
+            <ul>
+                <li><a href="index.html"><i class="fas fa-home"></i> <span>Home</span></a></li>
+                <li><a href="about.html"><i class="fas fa-user"></i> <span>About</span></a></li>
+                <li><a href="skills.html"><i class="fas fa-star"></i> <span>Skills</span></a></li>
+                <li><a href="projects.html"><i class="fas fa-folder"></i> <span>Projects</span></a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> <span>Contact</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+    <!-- Home / Introduction -->
+    <section id="home" class="home">
+        <h2>Hello, I'm <span>Bruce Ybañez</span></h2>
+        <p>Aspiring Developer | Computer Science Student | Gamer</p>
+        <a href="file:///C:/Users/pejan/Downloads/Ybanez-CV-Resume.pdf" class="btn" target="_blank" rel="noopener">Download Resume</a>
+    </section>
+    </main>
+
+    <script>
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            const main = document.getElementById('main-content');
+            
+            sidebar.classList.toggle('minimized');
+            main.classList.toggle('minimized');
+        }
+    </script>
+
+</body>
+</html>
